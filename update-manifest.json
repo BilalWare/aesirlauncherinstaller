@@ -1,0 +1,8 @@
+{
+  "android": {
+    "versionCode": 200033,
+    "versionName": "2.5.0",
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v2.5.0/AesirLauncher-2.5.0.apk",
+    "changelog": "Kontroller sadeleştirildi: ekranda 23 yerine 9 buton, kalan tuşlar ••• menüsünde.\nJoystick ile hareket varsayılan olarak açık; boyutu ve konumu ayarlanabiliyor.\nKontrol boyutu için ölçek ayarı eklendi (Ayarlar > Gelişmiş ve oyun içi menü).\nHotbar ve oyun arayüzü büyütüldü.\nBellek ayarını 4 GB üstüne çıkarınca oyunun açılmamasına yol açan hata düzeltildi.\nSesli sohbet mobilde etkinleştirildi.\nİndirme ekranı artık gerçek yüzdeyi, dosya sayısını ve boyutu gösteriyor; her açılıştaki gereksiz doğrulama kaldırıldı."
+  }
+}
