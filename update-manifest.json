@@ -2,7 +2,7 @@
   "android": {
     "versionCode": 600000,
     "versionName": "6.0",
-    "size": 330007139,
+    "size": 330011335,
     "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.0/AesirLauncher-6.0.apk",
     "changelog": "Kontroller sadelestirildi, joystick eklendi, kontrol boyutu ayarlanabiliyor. Hotbar buyutuldu. Bellek ayarindan kaynaklanan acilmama sorunu giderildi. Sesli sohbet acildi. Indirme ekrani boyut ve hiz gosteriyor."
   }
