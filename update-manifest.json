@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 601000,
-    "versionName": "6.1",
-    "size": 314229574,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.1/AesirLauncher-6.1.apk",
+    "versionCode": 602000,
+    "versionName": "6.2",
+    "size": 314237806,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.2/AesirLauncher-6.2.apk",
     "changelog": "Ufak hata duzeltmeleri ve iyilestirmeler."
   }
 }
