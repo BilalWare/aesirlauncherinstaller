@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 602000,
-    "versionName": "6.2",
-    "size": 314237806,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.2/AesirLauncher-6.2.apk",
-    "changelog": "Ufak hata duzeltmeleri ve iyilestirmeler."
+    "versionCode": 605000,
+    "versionName": "6.5",
+    "size": 314213509,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.5/AesirLauncher-6.5.apk",
+    "changelog": "Envanterde shift ile hızlı eşya taşıma düzeltildi. Kontrollerin kaybolması sorunu giderildi. Jiroskop iyileştirildi. Sesli sohbet için bas-konuş butonu eklendi. Oyun içi menü yenilendi."
   }
 }
