@@ -4,6 +4,6 @@
     "versionName": "6.6",
     "size": 314264719,
     "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.6/AesirLauncher-6.6.apk",
-    "changelog": "Kontrol düzeni, gamepad ve renderer ayarları yenilendi; kullanımı daha net."
+    "changelog": "Kontrol düzeni, gamepad ve renderer ayarları yenilendi; kullanımı daha net.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
   }
 }
