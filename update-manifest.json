@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 606000,
-    "versionName": "6.6",
-    "size": 314264719,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.6/AesirLauncher-6.6.apk",
-    "changelog": "Kontrol düzeni, gamepad ve renderer ayarları yenilendi; kullanımı daha net.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
+    "versionCode": 607000,
+    "versionName": "6.7",
+    "size": 314278355,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.7/AesirLauncher-6.7.apk",
+    "changelog": "Menülerde sanal fare artık üç nokta menüsünden açılıp kapatılabiliyor; Esc düğmesi envanter ve sandıklarda da duruyor. Sohbette rakamların iki kez yazılması, mod aramasındaki hata ve APK dosyasının modpack sanılması düzeltildi; OTG fare desteği iyileştirildi.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
   }
 }
