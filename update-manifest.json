@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 608000,
-    "versionName": "6.8",
-    "size": 314279871,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v6.8/AesirLauncher-6.8.apk",
-    "changelog": "Haritada iki parmakla yakınlaştırma geldi; mini haritaya dokununca tam ekran harita açılıyor. Menülerde iki parmakla kaydırma ve yakınlaştırma artık birbirine karışmıyor. Oyun içi FPS göstergesi, Aesir'in kendi göstergesiyle üst üste binmesin diye varsayılan olarak kapalı.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
+    "versionCode": 700000,
+    "versionName": "7.0",
+    "size": 314587795,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0/AesirLauncher-7.0.apk",
+    "changelog": "Yeni görünüm: launcher baştan yenilendi; geniş ekranlarda ana sayfa iki sütun. Arkadaşlar launcher'a geldi: arkadaş listesi, istekler ve sohbet artık oyuna girmeden de elinde, oyuncuların gerçek kafalarıyla. Keşfet sadeleşti: Modrinth'ten mod ve kaynak paketini tek dokunuşla yükle, gereken modlar da kendiliğinden iner. Modlar ekranında senin modların ve Aesir ile gelenler ayrı. Ana sayfadaki oyuncu sayısı yeniden görünüyor. Giriş ekranında klavye açıkken şifre alanı ve Giriş yap düğmesi artık kapanmıyor.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
   }
 }
