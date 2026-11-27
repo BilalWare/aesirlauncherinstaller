@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 700000,
-    "versionName": "7.0",
-    "size": 314587795,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0/AesirLauncher-7.0.apk",
-    "changelog": "Yeni görünüm: launcher baştan yenilendi; geniş ekranlarda ana sayfa iki sütun. Arkadaşlar launcher'a geldi: arkadaş listesi, istekler ve sohbet artık oyuna girmeden de elinde, oyuncuların gerçek kafalarıyla. Keşfet sadeleşti: Modrinth'ten mod ve kaynak paketini tek dokunuşla yükle, gereken modlar da kendiliğinden iner. Modlar ekranında senin modların ve Aesir ile gelenler ayrı. Ana sayfadaki oyuncu sayısı yeniden görünüyor. Giriş ekranında klavye açıkken şifre alanı ve Giriş yap düğmesi artık kapanmıyor.\n\nUYARI: Kurulum sırasında bir seçim ekranı çıkarsa \"Paket Yükleyici\" ile aç. Bilinmeyen kaynaklara izin sorarsa Aesir'e izin ver, yoksa güncelleme kurulmaz."
+    "versionCode": 700100,
+    "versionName": "7.0.1",
+    "size": 314591935,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0.1/AesirLauncher-7.0.1.apk",
+    "changelog": "Güncelleme hatası düzeltildi: \"Kurulum başlatılamadı: Too many active sessions\" hatası artık çıkmıyor, güncelleme dosyası her denemede baştan inmiyor.\n\nHata alırsan: aesirmc.com'dan Android dosyasını tarayıcıyla indir ve \"Paket Yükleyici\" ile aç. Hesabın ve ayarların silinmez."
   }
 }
