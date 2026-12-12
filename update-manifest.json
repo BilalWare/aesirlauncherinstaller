@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 700100,
-    "versionName": "7.0.1",
-    "size": 314591935,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0.1/AesirLauncher-7.0.1.apk",
-    "changelog": "Güncelleme hatası düzeltildi: \"Kurulum başlatılamadı: Too many active sessions\" hatası artık çıkmıyor, güncelleme dosyası her denemede baştan inmiyor.\n\nHata alırsan: aesirmc.com'dan Android dosyasını tarayıcıyla indir ve \"Paket Yükleyici\" ile aç. Hesabın ve ayarların silinmez."
+    "versionCode": 700200,
+    "versionName": "7.0.2",
+    "size": 314671283,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0.2/AesirLauncher-7.0.2.apk",
+    "changelog": "Oyun artık \"JVM 1\" hatasıyla kapanmıyor: uygulamaya geri dönünce ya da ekran dönünce açık oyun korunuyor.\nModlar ekranına Kaynak Paketleri düğmesi geldi.\nJiroskop yan çevrilmiş ekranda doğru yöne dönüyor.\nArkadaşlar: resmi Aesir kanalı, sohbet geçmişi diğer cihazlarla birleşiyor, oyundaki arkadaşına Katıl ile girebilirsin.\nArkadaş bağlantısı daha az kopuyor, iletilemeyen mesaj kendiliğinden yeniden gönderiliyor."
   }
 }
