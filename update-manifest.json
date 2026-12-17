@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 700200,
-    "versionName": "7.0.2",
-    "size": 314671283,
-    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.0.2/AesirLauncher-7.0.2.apk",
-    "changelog": "Oyun artık \"JVM 1\" hatasıyla kapanmıyor: uygulamaya geri dönünce ya da ekran dönünce açık oyun korunuyor.\nModlar ekranına Kaynak Paketleri düğmesi geldi.\nJiroskop yan çevrilmiş ekranda doğru yöne dönüyor.\nArkadaşlar: resmi Aesir kanalı, sohbet geçmişi diğer cihazlarla birleşiyor, oyundaki arkadaşına Katıl ile girebilirsin.\nArkadaş bağlantısı daha az kopuyor, iletilemeyen mesaj kendiliğinden yeniden gönderiliyor."
+    "versionCode": 710000,
+    "versionName": "7.1.0",
+    "size": 314677109,
+    "url": "https://github.com/BilalWare/aesirlauncherinstaller/releases/download/android-v7.1.0/AesirLauncher-7.1.0.apk",
+    "changelog": "Ana ekranda etkinlik ve haber kartları: yaklaşan etkinlikler geri sayımla görünüyor, karttan doğrudan ilgili moda girebilirsin.\nHaberler ekranında bu hafta ve gelecek haftanın etkinlik takvimi.\nBakım ve önemli duyurular ana ekranın üstünde şerit olarak çıkıyor.\nGüvenlik ve kararlılık iyileştirmeleri."
   }
 }
